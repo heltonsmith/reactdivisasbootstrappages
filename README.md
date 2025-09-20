@@ -68,3 +68,24 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+## Dependencias principales
+
+- **react**: Librería principal para construir interfaces de usuario.
+- **react-dom**: Permite renderizar componentes React en el DOM.
+- **react-router-dom**: Navegación y enrutamiento entre páginas.
+  ```bash
+  npm install react-router-dom
+  ```
+- **bootstrap**: Framework CSS para estilos y componentes responsivos.
+  ```bash
+  npm install bootstrap
+  ```
+
+## Cómo instalar las dependencias
+
+Ejecuta en la raíz del proyecto:
+```bash
+npm install
+```
